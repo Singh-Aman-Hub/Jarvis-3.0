@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "name": {
+      "value": "Aman",
+      "updated": "2026-05-05"
+    },
+    "job": {
+      "value": "Second-year Computer Science Engineering student",
+      "updated": "2026-05-05"
+    }
+  },
+  "preferences": {
+    "interests": {
+      "value": "AI and building optimized machines",
+      "updated": "2026-05-05"
+    }
+  },
+  "projects": {},
+  "relationships": {},
+  "wishes": {},
+  "notes": {}
+}
